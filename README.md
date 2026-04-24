@@ -1,6 +1,5 @@
 # Overview
 
-{Important!  Do not say in this section that this is college assignment.  Talk about what you are trying to accomplish as a software engineer to further your learning.}
 This basic program prints "Hello, World!" to the screen. This is the beginning of my software portfolio.
 To make it a little more fancy this program prints it one character at a time.
 
